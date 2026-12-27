@@ -1,0 +1,16 @@
+*.blend[0-9]*
+*.blend@
+*.tmp
+*.log
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+node_modules/
+.DS_Store
+Thumbs.db
+/Paket/src/visning/cache/
+/Paket/src/visning/models.json
+/Paket/src/dist/
+/Paket/dist/

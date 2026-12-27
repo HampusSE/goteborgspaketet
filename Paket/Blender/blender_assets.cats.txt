@@ -1,0 +1,7 @@
+VERSION 1
+d13a3990-067a-5054-9392-697294588c71:Göteborg/Gaturum:Göteborg-Gaturum
+342a53ab-4797-5b54-b94e-f367fc3230a1:Göteborg/Hamn:Göteborg-Hamn
+1af2d0fe-1816-5c8e-8e28-4b0bac6e5642:Göteborg/Kulturarv:Göteborg-Kulturarv
+a2e102c6-20db-5eb0-9f68-ba4d476c9a24:Göteborg/Silhuett:Göteborg-Silhuett
+d5fb4c70-a130-58d5-8f06-7eed34a888c2:Göteborg/Kartor:Göteborg-Kartor
+2ca50745-294d-5aa5-99e5-0136b39608a2:Göteborg/Trafik:Göteborg-Trafik

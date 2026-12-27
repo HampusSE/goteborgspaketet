@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="sv">
+<meta charset="UTF-8">
+<!--
+Göteborgspaketet v0.4.0 · HampusSE · https://github.com/HampusSE/goteborgspaketet
+Modeller och eget bildmaterial · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/
+Länsgränser · Natural Earth (public domain). Sommarbilden är AI-genererad.
+Visarkod
+MIT License
+
+Copyright (c) 2026 HampusSE
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and
+associated documentation files (the "Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the
+following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial
+portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT
+LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO
+EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE
+USE OR OTHER DEALINGS IN THE SOFTWARE.
+-->
+
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f2f2ed">
+<title>Göteborgspaketet · 50 modeller i 3D</title>
+<style>/*STYLE*/</style>
+<body>
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="wave" viewBox="0 0 40 36"><path d="M2 10 Q7 3 14 7 T27 8 T38 6 M2 19 Q7 12 14 16 T27 17 T38 15 M2 28 Q7 21 14 25 T27 26 T38 24" stroke-width="3.35"/></symbol>
+<symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></symbol>
+<symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V4h5M16 4h5v5M21 15v5h-5M8 20H3v-5"/></symbol>
+<symbol id="shrink" viewBox="0 0 24 24"><path d="M8 4v5H3M21 9h-5V4M16 20v-5h5M3 15h5v5"/></symbol>
+<symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 16v-5m0-3.5v.1" stroke-width="2.3"/></symbol>
+<symbol id="prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+<symbol id="next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="M7 5q0-2 2-1l11 7q1 1 0 2L9 20q-2 1-2-1z" stroke-width="1"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14m8 0V5" stroke-width="4"/></symbol>
+<symbol id="reset" viewBox="0 0 24 24"><path d="M3 10a9 9 0 1 1 2.4 8 M3 4v6h6"/></symbol>
+<symbol id="find" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+<symbol id="save" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M3 15v5h18v-5"/></symbol>
+<symbol id="rotate" viewBox="0 0 24 24"><path d="M3.3 13Q3 11 5.5 10Q12 6.5 19 10C25 14 17 18 10 17m3 3-3-3 3-3M12 3v2"/></symbol>
+</defs></svg>
+<main id="stage">
+<canvas id="scene" tabindex="0" aria-label="Modell i 3D. Dra för att rotera, skrolla för att zooma och håll ned Skift när du drar för att flytta. Byt modell med piltangenterna."></canvas>
+<div id="frame"><img id="fallback" hidden alt=""></div>
+<div id="wings" aria-hidden="true"><img alt=""><img alt=""></div>
+<header><div class="brand"><svg><use href="#wave"/></svg>Göteborgspaketet</div>
+<nav>
+<button class="pill glass" id="browse" title="Sök bland alla modeller (S)" aria-haspopup="dialog"><svg><use href="#grid"/></svg><span>Alla modeller</span></button>
+<button class="round glass" id="details" aria-label="Modellinfo och inställningar" title="Modellinfo och inställningar (I)" aria-expanded="false" aria-controls="panel"><svg><use href="#info"/></svg></button>
+<button class="round glass" id="full" aria-label="Helskärm" title="Helskärm (F)"><svg><use href="#expand"/></svg></button>
+</nav></header>
+<button class="round glass side" id="back" title="Föregående modell (←)" aria-label="Föregående modell"><svg><use href="#prev"/></svg></button>
+<button class="round glass side" id="forward" title="Nästa modell (→)" aria-label="Nästa modell"><svg><use href="#next"/></svg></button>
+<section id="title" aria-live="polite" aria-atomic="true"><div class="eyebrow"><i></i><span id="cat"></span><span class="rule"></span><span id="index"></span></div><h1></h1></section>
+<footer>
+<div class="dock glass">
+<button class="round" id="auto" aria-label="Starta bildspel" title="Starta bildspel (mellanslag)"><svg><use href="#play"/></svg></button>
+<div id="rail" aria-label="Välj modell"></div>
+<button class="round" id="home" aria-label="Återställ vyn" title="Återställ vyn (R)"><svg><use href="#reset"/></svg></button>
+</div>
+</footer>
+<aside id="panel" class="glass" hidden aria-label="Modellinfo">
+<div class="line"><strong>Modellinfo</strong><button class="round" id="dismiss" aria-label="Stäng modellinfo"><svg><use href="#close"/></svg></button></div>
+<h2 id="label"></h2>
+<div class="line segment"><button id="high">LOD 0</button><button id="low">LOD 1</button></div>
+<div id="viewpoints" class="line"><button data-view="front">Framifrån</button><button data-view="rear" title="Bakifrån (B)">Bakifrån</button><button data-view="left">Vänster</button><button data-view="right">Höger</button><button data-view="top">Ovanifrån</button><button data-view="base" title="Underifrån (U)">Underifrån</button></div>
+<dl>
+<dt>Trianglar</dt><dd id="tri"></dd>
+<dt>Mått i meter · X × Y × Z</dt><dd id="size"></dd>
+<dt>Material</dt><dd id="mat"></dd>
+</dl>
+<div id="colors"></div>
+<div id="checks"><label><input id="plain" type="checkbox"> Neutral bakgrund (N)</label><label><input id="edges" type="checkbox"> Visa triangelnät</label>
+<label><input id="spin" type="checkbox"> Rotera automatiskt</label></div>
+<button id="saveFile"><svg><use href="#save"/></svg><span></span></button>
+<p id="help">Dra för att rotera. Skrolla för att zooma. Håll ned Skift och dra för att panorera. B visar baksidan, U undersidan och R återställer vyn.</p>
+</aside>
+</main>
+<dialog id="library">
+<div class="line"><h2>Alla modeller <small></small></h2><button class="round glass" id="dismissGrid" aria-label="Stäng översikt"><svg><use href="#close"/></svg></button></div>
+<div id="filter"><label><svg><use href="#find"/></svg><input type="search" placeholder="Sök på modell, plats eller linje" aria-label="Sök på modell, plats eller linje" autofocus></label><div id="tabs"></div></div>
+<div id="results"></div>
+</dialog>
+<script>/*LOGIC*/</script>
+</body></html>

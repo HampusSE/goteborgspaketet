@@ -1,0 +1,13 @@
+{
+  "version": "2.0.0-dev.3.10",
+  "models": 50,
+  "files": 100,
+  "errors": 0,
+  "warnings": 0,
+  "info": 0,
+  "byCode": {},
+  "tris": [
+    1342380,
+    623623
+  ]
+}
