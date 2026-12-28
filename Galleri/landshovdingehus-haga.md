@@ -17,9 +17,9 @@ Konditoriet under den randiga markisen och husets adress är fiktiva.
 
 </details>
 
-**16,049 × 11,975 × 14,89 m** (X × Y × Z) · [I en scen](Scener.md#cafe)
+**17,122 × 11,975 × 14,89 m** (X × Y × Z) · [I en scen](Scener.md#cafe)
 
-[GLB för närbilder](../Paket/GLB/LOD0/landshovdingehus-haga.glb) · LOD&nbsp;0 · 22 888 trianglar<br>
-[GLB för avstånd](../Paket/GLB/LOD1/landshovdingehus-haga.glb) · LOD&nbsp;1 · 10 398 trianglar
+[GLB för närbilder](../Paket/GLB/LOD0/landshovdingehus-haga.glb) · LOD&nbsp;0 · 25 084 trianglar<br>
+[GLB för avstånd](../Paket/GLB/LOD1/landshovdingehus-haga.glb) · LOD&nbsp;1 · 11 087 trianglar
 
 [Göteborgspaketet](../README.md) · [Modellregister](Register.md) · [Licenser](../LICENSE.md)

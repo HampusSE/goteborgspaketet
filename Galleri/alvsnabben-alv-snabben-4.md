@@ -19,7 +19,7 @@ På soldäck står orange bänkar intill den upphöjda styrhytten. Skrovet börj
 
 **32,589 × 8,167 × 10,928 m** (X × Y × Z) · [I en scen](Scener.md#ferry)
 
-[GLB för närbilder](../Paket/GLB/LOD0/alvsnabben-alv-snabben-4.glb) · LOD&nbsp;0 · 19 753 trianglar<br>
-[GLB för avstånd](../Paket/GLB/LOD1/alvsnabben-alv-snabben-4.glb) · LOD&nbsp;1 · 8 731 trianglar
+[GLB för närbilder](../Paket/GLB/LOD0/alvsnabben-alv-snabben-4.glb) · LOD&nbsp;0 · 21 745 trianglar<br>
+[GLB för avstånd](../Paket/GLB/LOD1/alvsnabben-alv-snabben-4.glb) · LOD&nbsp;1 · 9 543 trianglar
 
 [Göteborgspaketet](../README.md) · [Modellregister](Register.md) · [Licenser](../LICENSE.md)

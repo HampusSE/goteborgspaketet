@@ -127,15 +127,28 @@ def cloth(tag,point,n,m):
     v=[point(i/n,j/m) for j in range(m+1) for i in range(n+1)]
     f=[(k,k+1,k+n+2,k+n+1) for j in range(m) for k in range(j*(n+1),j*(n+1)+n)]
     mesh(tag,v,f,canvas)
-    for i in range(0,n+1,2):
+    for i in range(0,n+1,3):
         if low:continue
         for j in range(m):rod('Våd',point(i/n,j/m),point(i/n,(j+1)/m),.017,'#BFAF8E')
 def square(x,z,width,drop):
     def pt(u,v):
         y=(u-.5)*width*(1+.16*v)
-        return (x+.31+.34*y+drop*.17*sin(pi*v)*(.74+.26*sin(pi*u)),y,z-drop*v+.81*sin(pi*u)*v)
+        # Vinden fyller seglet mellan liken. Underliket lyfter mellan skothornen.
+        belly=drop*.235*sin(pi*v)*(.35+.65*sin(pi*u))
+        seam=.068*sin(9*pi*u)*sin(pi*v)
+        return (x+.31+.34*y+belly+seam,y,z-drop*v+drop*.111*sin(pi*u)*v)
     rod('Rå',pt(-.054,0),pt(1.054,0),.142,tar)
-    cloth('Råsegel',pt,10,6)
+    cloth('Råsegel',pt,10 if low else 14,6 if low else 8)
+    if not low:
+        for i in range(14):
+            rod('Underlik',pt(i/14,1),pt((i+1)/14,1),.044,rope)
+        for t in (0,1):
+            for j in range(8):
+                rod('Sidolik',pt(t,j/8),pt(t,(j+1)/8),.042,rope)
+            rod('Skot',pt(t,1),(x-2.41,4.21*(2*t-1),6.31),.039,tar)
+        for i in range(1,10):
+            a=Vector(pt(i/10,.74))
+            rod('Revsejsing',a,a+Vector((.12,.032,-.34)),.028,'#9F8560')
     for t in (0,1):
         rod('Brass',pt(t,0),(x-7,4*(2*t-1),7.51),.031,rope)
         rod('Dirk',pt(t,0),(x,0,z+3.33),.036,rope)
@@ -152,6 +165,16 @@ for x,H,rig in [(-14,32,[(25,11,7)]),(-1,47,[(23,20.72,11.44),(35,15.2,10.94),(4
         for k in range(1,26,3 if low else 1):rod('Vevling',a.lerp(p-Vector((.6,0,0)),k/26),b.lerp(p+Vector((.6,0,0)),k/26),.023,rope)
         rod('Stag',(x,0,H-1),a,.045,tar)
     for z,w,d in rig:square(x,z,w,d)
+    if not low:
+        # De övre vanten, med vevlingar och stag från märsen till salningen.
+        for sign in (-1,1):
+            left=Vector((x-1.24,sign*1.14,z0-.53))
+            right=Vector((x+1.24,sign*1.14,z0-.53))
+            peak=Vector((x,sign*.27,H*.8))
+            for j in range(4):
+                rod('Märsvant',left.lerp(right,j/3),peak+Vector(((j-1.5)*.142,0,0)),.038,tar)
+            for j in range(1,15):
+                rod('Vevling',left.lerp(peak-Vector((.213,0,0)),j/15),right.lerp(peak+Vector((.213,0,0)),j/15),.023,rope)
 rod('Bogspröt',(16,0,5.5),(34.5,0,13),.241,spar)
 rod('Klyvarbom',(29,0,10.8),(37.4,0,14.2),.159,tar)
 for a,b in [((-14,0,31),(-1,0,22)),((-1,0,46),(13,0,32)),((13,0,41),(37.4,0,14.2)),((13,0,32),(32.4,0,12.1)),((-1,0,35),(13,0,20))]:

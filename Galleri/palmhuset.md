@@ -19,7 +19,7 @@ På de bakre gavlarna möter glaspartierna det röda teglet.
 
 **60,19 × 25,151 × 16,1 m** (X × Y × Z) · [Nio vinklar](../Paket/Vyer/palmhuset.png) · [I en scen](Scener.md#park)
 
-[GLB för närbilder](../Paket/GLB/LOD0/palmhuset.glb) · LOD&nbsp;0 · 67 894 trianglar<br>
-[GLB för avstånd](../Paket/GLB/LOD1/palmhuset.glb) · LOD&nbsp;1 · 29 785 trianglar
+[GLB för närbilder](../Paket/GLB/LOD0/palmhuset.glb) · LOD&nbsp;0 · 68 790 trianglar<br>
+[GLB för avstånd](../Paket/GLB/LOD1/palmhuset.glb) · LOD&nbsp;1 · 30 055 trianglar
 
 [Göteborgspaketet](../README.md) · [Modellregister](Register.md) · [Licenser](../LICENSE.md)

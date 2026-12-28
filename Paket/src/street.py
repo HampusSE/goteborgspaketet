@@ -67,6 +67,29 @@ for kind,(name,plank,trim,stone,shop,sign) in enumerate([
         B(x,0,11.44,.035,1.064,1.07,cream)
         B(x,0,11.44,.04,.852,.862,glass[0])
         for a,b in [(.94,.066),(.068,.92)]:B(x,0,11.44,.045,a,b,cream)
+    if not kind:
+        # Hagas fria kortsida. Låt det mesta av hörnets panel vara synlig mellan fönstren.
+        for j,y in enumerate((-3.75,-1.25,1.25,3.75)):
+            for storey,z in enumerate((2.02,5.51,8.74)):
+                B(8.037,y,z,.106,1.67,2.356,cream)
+                B(8.104,y,z,.046,1.502,2.18,trim)
+                B(8.131,y,z,.022,1.372,2.028,glass[(j+storey*2)%len(glass)])
+                B(8.159,y,z,.042,.053,2.121,cream)
+                B(8.157,y,z+.386,.037,1.45,.069,cream)
+                B(8.092,y,z-1.216,.347,1.912,.126,cream,.014)
+                if not low:
+                    B(8.148,y,z+.796,.02,1.354,.387,'#75929A')
+                    B(8.137,y,z+1.215,.201,1.836,.094,cream)
+                    for dy in (-.533,.533):
+                        B(8.117,y+dy,z-1.346,.234,.128,.139,trim)
+        for y in (-2.462,2.462):
+            box('Markis',(8.524,y,3.446),(1.142,4.741,.074),shop,0,(0,.24,0))
+            B(9.042,y,3.211,.062,4.741,.201,shop)
+            B(9.082,y,3.163,.031,4.741,.022,cream)
+            for dy in (-2.17,2.17):
+                rod('Markisstöd',(8.05,y+dy,3.054),(9.05,y+dy,3.275),.027,iron)
+        for y in (-4.884,4.884):
+            B(8.056,y,5.337,.136,.168,9.792,cream)
     for x in (-5.35,3.88):
         B(x,.68,13.3,.93,.84,2.26,'#934E3B')
         B(x,.68,14.4,1.14,1.03,.22,'#604442')

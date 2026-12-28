@@ -142,6 +142,18 @@ def gbg_boats():
                 cyl('Surrning',(x+d,s*3.216,5.333),.386,.066,iron,(0,pi/2,0),12)
                 box('Vagga',(x+d,s*3.216,4.752),(.097,.406,.586),iron)
         buoy(.88,s*3.843,5.017,.328)
+        buoy(-10.566,s*3.843,5.017,.328)
+        # Räddningsstegar med grepp ovanför relingen vid akterdäck.
+        for x in (-14.064,-13.534):
+            rod('Stegsida',(x,s*4.043,1.129),(x,s*4.043,5.468),.037,steel)
+            rod('Överböj',(x,s*4.043,5.468),(x,s*3.786,5.468),.037,steel)
+        for j in range(13):
+            rod('Stegpinne',(-14.062,s*4.047,1.26+.316*j),(-13.536,s*4.047,1.26+.316*j),.025,steel)
+        if not low:
+            for x in (-10.751,-8.93,-7.11,-5.29,-3.47,-1.65,.17):
+                for v in (-.122,0,.122):
+                    box('Sittbräda',(x+v,s*1.737,4.912),(.106,1.49,.018),'#E1B271')
+                box('Rygglist',(x-.203,s*1.737,5.249),(.109,1.511,.057),teak)
         # Dekorrand och en av de två bakåtlutande ventilationshuvarna.
         lower=cabin(-13.611,-10.761,.534,.126)
         foot=[(x,y+s*2.56) for x,y in lower]

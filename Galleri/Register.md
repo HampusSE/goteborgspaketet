@@ -6,19 +6,19 @@ Klicka på namnet för bilder eller på antalet trianglar för GLB-filen. LOD 0 
 
 | Modell och mått | LOD 0 | LOD 1 |
 |:---|---:|---:|
-| **01** · [M29 nr 834 · 3 Kålltorp](m29-3-kalltorp.md#modell)<br>15,133 × 3,186 × 5,2 m | [16 290](../Paket/GLB/LOD0/m29-3-kalltorp.glb) | [8 455](../Paket/GLB/LOD1/m29-3-kalltorp.glb) |
+| **01** · [M29 nr 834 · 3 Kålltorp](m29-3-kalltorp.md#modell)<br>15,133 × 3,186 × 5,2 m | [16 926](../Paket/GLB/LOD0/m29-3-kalltorp.glb) | [8 543](../Paket/GLB/LOD1/m29-3-kalltorp.glb) |
 | **02** · [Skansen Kronan](skansen-kronan.md#modell)<br>25,444 × 27,035 × 27,92 m | [63 585](../Paket/GLB/LOD0/skansen-kronan.glb) | [26 569](../Paket/GLB/LOD1/skansen-kronan.glb) |
-| **03** · [Ostindiefararen Götheborg](ostindiefararen-gotheborg.md#modell)<br>67,033 × 24,067 × 52,239 m | [29 851](../Paket/GLB/LOD0/ostindiefararen-gotheborg.glb) | [10 025](../Paket/GLB/LOD1/ostindiefararen-gotheborg.glb) |
+| **03** · [Ostindiefararen Götheborg](ostindiefararen-gotheborg.md#modell)<br>67,033 × 24,111 × 52,239 m | [40 059](../Paket/GLB/LOD0/ostindiefararen-gotheborg.glb) | [10 026](../Paket/GLB/LOD1/ostindiefararen-gotheborg.glb) |
 | **04** · [Läppstiftet – Lilla Bommen 1](lappstiftet.md#modell)<br>37,992 × 27,435 × 86,0 m | [15 815](../Paket/GLB/LOD0/lappstiftet.glb) | [8 986](../Paket/GLB/LOD1/lappstiftet.glb) |
-| **05** · [Feskekôrka](feskekorka.md#modell)<br>44,363 × 17,72 × 14,26 m | [42 361](../Paket/GLB/LOD0/feskekorka.glb) | [21 051](../Paket/GLB/LOD1/feskekorka.glb) |
+| **05** · [Feskekôrka](feskekorka.md#modell)<br>44,363 × 17,72 × 15,635 m | [43 937](../Paket/GLB/LOD0/feskekorka.glb) | [18 563](../Paket/GLB/LOD1/feskekorka.glb) |
 | **06** · [Ledbuss · 17 Östra Sjukhuset](buss-17-ostra-sjukhuset.md#modell)<br>19,054 × 3,186 × 3,476 m | [23 698](../Paket/GLB/LOD0/buss-17-ostra-sjukhuset.glb) | [12 391](../Paket/GLB/LOD1/buss-17-ostra-sjukhuset.glb) |
-| **07** · [Landshövdingehus · Haga](landshovdingehus-haga.md#modell)<br>16,049 × 11,975 × 14,89 m | [22 888](../Paket/GLB/LOD0/landshovdingehus-haga.glb) | [10 398](../Paket/GLB/LOD1/landshovdingehus-haga.glb) |
-| **08** · [Palmhuset](palmhuset.md#modell)<br>60,19 × 25,151 × 16,1 m | [67 894](../Paket/GLB/LOD0/palmhuset.glb) | [29 785](../Paket/GLB/LOD1/palmhuset.glb) |
+| **07** · [Landshövdingehus · Haga](landshovdingehus-haga.md#modell)<br>17,122 × 11,975 × 14,89 m | [25 084](../Paket/GLB/LOD0/landshovdingehus-haga.glb) | [11 087](../Paket/GLB/LOD1/landshovdingehus-haga.glb) |
+| **08** · [Palmhuset](palmhuset.md#modell)<br>60,19 × 25,151 × 16,1 m | [68 790](../Paket/GLB/LOD0/palmhuset.glb) | [30 055](../Paket/GLB/LOD1/palmhuset.glb) |
 | **09** · [Eriksbergskranen](eriksbergskranen.md#modell)<br>120,075 × 34,72 × 84,478 m | [10 586](../Paket/GLB/LOD0/eriksbergskranen.glb) | [6 163](../Paket/GLB/LOD1/eriksbergskranen.glb) |
 | **10** · [M1 nr 15 · Lisebergslinjen](m1-15-lisebergslinjen.md#modell)<br>8,08 × 2,311 × 5,196 m | [17 286](../Paket/GLB/LOD0/m1-15-lisebergslinjen.glb) | [7 171](../Paket/GLB/LOD1/m1-15-lisebergslinjen.glb) |
 | **11** · [Älvsborgsbron](alvsborgsbron.md#modell)<br>940,44 × 40,36 × 116,38 m | [50 484](../Paket/GLB/LOD0/alvsborgsbron.glb) | [28 139](../Paket/GLB/LOD1/alvsborgsbron.glb) |
 | **12** · [Kuggen](kuggen.md#modell)<br>52,749 × 32,855 × 19,99 m | [52 146](../Paket/GLB/LOD0/kuggen.glb) | [18 085](../Paket/GLB/LOD1/kuggen.glb) |
-| **13** · [Älv-Snabben 4 · 285 Stenpiren](alvsnabben-alv-snabben-4.md#modell)<br>32,589 × 8,167 × 10,928 m | [19 753](../Paket/GLB/LOD0/alvsnabben-alv-snabben-4.glb) | [8 731](../Paket/GLB/LOD1/alvsnabben-alv-snabben-4.glb) |
+| **13** · [Älv-Snabben 4 · 285 Stenpiren](alvsnabben-alv-snabben-4.md#modell)<br>32,589 × 8,167 × 10,928 m | [21 745](../Paket/GLB/LOD0/alvsnabben-alv-snabben-4.glb) | [9 543](../Paket/GLB/LOD1/alvsnabben-alv-snabben-4.glb) |
 | **14** · [Karlatornet](karlatornet.md#modell)<br>35,635 × 37,968 × 246,0 m | [70 173](../Paket/GLB/LOD0/karlatornet.glb) | [29 459](../Paket/GLB/LOD1/karlatornet.glb) |
 | **15** · [Oscar Fredriks kyrka](oscar-fredriks-kyrka.md#modell)<br>36,378 × 59,576 × 70,92 m | [69 084](../Paket/GLB/LOD0/oscar-fredriks-kyrka.glb) | [33 574](../Paket/GLB/LOD1/oscar-fredriks-kyrka.glb) |
 | **16** · [Kålltorp · hållplatsskylt för linje 3](hallplats-kalltorp.md#modell)<br>1,04 × 0,308 × 3,349 m | [6 852](../Paket/GLB/LOD0/hallplats-kalltorp.glb) | [3 280](../Paket/GLB/LOD1/hallplats-kalltorp.glb) |

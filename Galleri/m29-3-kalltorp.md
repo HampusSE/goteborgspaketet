@@ -19,7 +19,7 @@ På sidan av vagn 834 har jag lagt in en egen annons med texten ”Fika i Haga�
 
 **15,133 × 3,186 × 5,2 m** (X × Y × Z) · [I en scen](Scener.md#street)
 
-[GLB för närbilder](../Paket/GLB/LOD0/m29-3-kalltorp.glb) · LOD&nbsp;0 · 16 290 trianglar<br>
-[GLB för avstånd](../Paket/GLB/LOD1/m29-3-kalltorp.glb) · LOD&nbsp;1 · 8 455 trianglar
+[GLB för närbilder](../Paket/GLB/LOD0/m29-3-kalltorp.glb) · LOD&nbsp;0 · 16 926 trianglar<br>
+[GLB för avstånd](../Paket/GLB/LOD1/m29-3-kalltorp.glb) · LOD&nbsp;1 · 8 543 trianglar
 
 [Göteborgspaketet](../README.md) · [Modellregister](Register.md) · [Licenser](../LICENSE.md)

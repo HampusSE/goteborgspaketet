@@ -4,19 +4,19 @@ Packa upp filerna och klicka på ett modellnamn för att öppna 3D-visaren. Klic
 
 | Nr | Namn | Mått i meter | LOD 0 | LOD 1 |
 |---:|---|---|---:|---:|
-| 01 | [M29 nr 834 · 3 Kålltorp](Katalog.html#m29-3-kalltorp) | 15,133 × 3,186 × 5,2 | [16 290](GLB/LOD0/m29-3-kalltorp.glb) | [8 455](GLB/LOD1/m29-3-kalltorp.glb) |
+| 01 | [M29 nr 834 · 3 Kålltorp](Katalog.html#m29-3-kalltorp) | 15,133 × 3,186 × 5,2 | [16 926](GLB/LOD0/m29-3-kalltorp.glb) | [8 543](GLB/LOD1/m29-3-kalltorp.glb) |
 | 02 | [Skansen Kronan](Katalog.html#skansen-kronan) | 25,444 × 27,035 × 27,92 | [63 585](GLB/LOD0/skansen-kronan.glb) | [26 569](GLB/LOD1/skansen-kronan.glb) |
-| 03 | [Ostindiefararen Götheborg](Katalog.html#ostindiefararen-gotheborg) | 67,033 × 24,067 × 52,239 | [29 851](GLB/LOD0/ostindiefararen-gotheborg.glb) | [10 025](GLB/LOD1/ostindiefararen-gotheborg.glb) |
+| 03 | [Ostindiefararen Götheborg](Katalog.html#ostindiefararen-gotheborg) | 67,033 × 24,111 × 52,239 | [40 059](GLB/LOD0/ostindiefararen-gotheborg.glb) | [10 026](GLB/LOD1/ostindiefararen-gotheborg.glb) |
 | 04 | [Läppstiftet – Lilla Bommen 1](Katalog.html#lappstiftet) | 37,992 × 27,435 × 86,0 | [15 815](GLB/LOD0/lappstiftet.glb) | [8 986](GLB/LOD1/lappstiftet.glb) |
-| 05 | [Feskekôrka](Katalog.html#feskekorka) | 44,363 × 17,72 × 14,26 | [42 361](GLB/LOD0/feskekorka.glb) | [21 051](GLB/LOD1/feskekorka.glb) |
+| 05 | [Feskekôrka](Katalog.html#feskekorka) | 44,363 × 17,72 × 15,635 | [43 937](GLB/LOD0/feskekorka.glb) | [18 563](GLB/LOD1/feskekorka.glb) |
 | 06 | [Ledbuss · 17 Östra Sjukhuset](Katalog.html#buss-17-ostra-sjukhuset) | 19,054 × 3,186 × 3,476 | [23 698](GLB/LOD0/buss-17-ostra-sjukhuset.glb) | [12 391](GLB/LOD1/buss-17-ostra-sjukhuset.glb) |
-| 07 | [Landshövdingehus · Haga](Katalog.html#landshovdingehus-haga) | 16,049 × 11,975 × 14,89 | [22 888](GLB/LOD0/landshovdingehus-haga.glb) | [10 398](GLB/LOD1/landshovdingehus-haga.glb) |
-| 08 | [Palmhuset](Katalog.html#palmhuset) | 60,19 × 25,151 × 16,1 | [67 894](GLB/LOD0/palmhuset.glb) | [29 785](GLB/LOD1/palmhuset.glb) |
+| 07 | [Landshövdingehus · Haga](Katalog.html#landshovdingehus-haga) | 17,122 × 11,975 × 14,89 | [25 084](GLB/LOD0/landshovdingehus-haga.glb) | [11 087](GLB/LOD1/landshovdingehus-haga.glb) |
+| 08 | [Palmhuset](Katalog.html#palmhuset) | 60,19 × 25,151 × 16,1 | [68 790](GLB/LOD0/palmhuset.glb) | [30 055](GLB/LOD1/palmhuset.glb) |
 | 09 | [Eriksbergskranen](Katalog.html#eriksbergskranen) | 120,075 × 34,72 × 84,478 | [10 586](GLB/LOD0/eriksbergskranen.glb) | [6 163](GLB/LOD1/eriksbergskranen.glb) |
 | 10 | [M1 nr 15 · Lisebergslinjen](Katalog.html#m1-15-lisebergslinjen) | 8,08 × 2,311 × 5,196 | [17 286](GLB/LOD0/m1-15-lisebergslinjen.glb) | [7 171](GLB/LOD1/m1-15-lisebergslinjen.glb) |
 | 11 | [Älvsborgsbron](Katalog.html#alvsborgsbron) | 940,44 × 40,36 × 116,38 | [50 484](GLB/LOD0/alvsborgsbron.glb) | [28 139](GLB/LOD1/alvsborgsbron.glb) |
 | 12 | [Kuggen](Katalog.html#kuggen) | 52,749 × 32,855 × 19,99 | [52 146](GLB/LOD0/kuggen.glb) | [18 085](GLB/LOD1/kuggen.glb) |
-| 13 | [Älv-Snabben 4 · 285 Stenpiren](Katalog.html#alvsnabben-alv-snabben-4) | 32,589 × 8,167 × 10,928 | [19 753](GLB/LOD0/alvsnabben-alv-snabben-4.glb) | [8 731](GLB/LOD1/alvsnabben-alv-snabben-4.glb) |
+| 13 | [Älv-Snabben 4 · 285 Stenpiren](Katalog.html#alvsnabben-alv-snabben-4) | 32,589 × 8,167 × 10,928 | [21 745](GLB/LOD0/alvsnabben-alv-snabben-4.glb) | [9 543](GLB/LOD1/alvsnabben-alv-snabben-4.glb) |
 | 14 | [Karlatornet](Katalog.html#karlatornet) | 35,635 × 37,968 × 246,0 | [70 173](GLB/LOD0/karlatornet.glb) | [29 459](GLB/LOD1/karlatornet.glb) |
 | 15 | [Oscar Fredriks kyrka](Katalog.html#oscar-fredriks-kyrka) | 36,378 × 59,576 × 70,92 | [69 084](GLB/LOD0/oscar-fredriks-kyrka.glb) | [33 574](GLB/LOD1/oscar-fredriks-kyrka.glb) |
 | 16 | [Kålltorp · hållplatsskylt för linje 3](Katalog.html#hallplats-kalltorp) | 1,04 × 0,308 × 3,349 | [6 852](GLB/LOD0/hallplats-kalltorp.glb) | [3 280](GLB/LOD1/hallplats-kalltorp.glb) |

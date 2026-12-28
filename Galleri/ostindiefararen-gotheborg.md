@@ -17,9 +17,9 @@ Skrovet fortsätter drygt fem meter under vattenlinjen. Placera vattenytan vid Z
 
 </details>
 
-**67,033 × 24,067 × 52,239 m** (X × Y × Z) · [I en scen](Scener.md#ship)
+**67,033 × 24,111 × 52,239 m** (X × Y × Z) · [I en scen](Scener.md#ship)
 
-[GLB för närbilder](../Paket/GLB/LOD0/ostindiefararen-gotheborg.glb) · LOD&nbsp;0 · 29 851 trianglar<br>
-[GLB för avstånd](../Paket/GLB/LOD1/ostindiefararen-gotheborg.glb) · LOD&nbsp;1 · 10 025 trianglar
+[GLB för närbilder](../Paket/GLB/LOD0/ostindiefararen-gotheborg.glb) · LOD&nbsp;0 · 40 059 trianglar<br>
+[GLB för avstånd](../Paket/GLB/LOD1/ostindiefararen-gotheborg.glb) · LOD&nbsp;1 · 10 026 trianglar
 
 [Göteborgspaketet](../README.md) · [Modellregister](Register.md) · [Licenser](../LICENSE.md)

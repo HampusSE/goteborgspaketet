@@ -382,6 +382,8 @@ def historic_landmarks():
                     u=(j+.5-count/2)*3.654/count
                     w=3.654/count-.139
                     h=.452 if count==3 else .89
+                    for side in (-1,1):
+                        rect(G,'Dörrfoder',burgundy,u+side*w/2,-.282,(2.353+h)*.5,.057,.086,2.38-h)
                     rect(G,'Dörrglas' if i==0 else 'Fönsterglas','#364541',u,-.239,(2.353+h)*.5,w,.081,2.353-h)
                     for k in range(1,4):
                         rect(G,'Spröjs',burgundy,u,-.291,h+k*(2.353-h)/4,w,.048,.036)
@@ -408,6 +410,16 @@ def historic_landmarks():
             disk(G,'Tegelram',brick2,0,-.05,6.912,.39,.11)
             disk(G,'Karm',burgundy,0,-.123,6.912,.312,.064)
             disk(G,'Rundfönster',reflection,0,-.166,6.912,.26,.055)
+            for d in (-1,1):
+                line('Korsspröjs',burgundy,G(-.182,-.212,6.912-d*.182),G(.182,-.212,6.912+d*.182),.022,4)
+            # Murade fönsterbröstningar och putsad avtäckning mot kanalen.
+            if sign==1 and not glazed:
+                rect(G,'Avtäckning',stonebase,0,-.12,1.092,4.132,.326,.124)
+                for u in (-1.56,0,1.56):
+                    rect(G,'Bröstning',brick2,u,-.091,.683,.163,.194,.681)
+                if not low:
+                    for j in range(16):
+                        rect(G,'Solbänk',brick if j%3 else brick2,(j-7.5)*.242,-.118,.959,.226,.194,.137)
             for j in [-2,-1,1,2]:
                 line('Takfals',edge,G(j,-.1,9.24-abs(j)*1.89),G(j,4,9.24-abs(j)*1.89),.02,4)
         for i in range(-3,5):
@@ -448,7 +460,12 @@ def historic_landmarks():
             for j in range(-7+row,8-row,2):
                 x=j*.362
                 panel(G,'Rombplåt',metal,[(x-.352,z),(x,z-.43),(x+.352,z),(x,z+.43)],-.107,.035)
+    # Höj nocken över tvärgavlarna med bibehållen lutning för de sju lägre valven.
     flush()
+    vertices=assets['Feskekôrka'][1][0]
+    for i,(x,y,z) in enumerate(vertices):
+        if z>9.35:
+            vertices[i]=(x,y,z+(z-9.35)*.28)
     start('Palmhuset')
     ivory='#F3EEE1'
     shade='#C7CCC1'
@@ -615,6 +632,18 @@ def historic_landmarks():
                     q=t(u+length,v,h+.204+(h-2.8)*.391)
                     tip=t(u+length+.132,v*1.1,q[2]-.26)
                     add('Löv',rand.choice(['#557139','#708745','#3D612C']),[p,t(u+length,v-.072,q[2]),q,t(u+length,v+.072,q[2]),tip],[(0,1,2),(0,2,3),(1,4,2),(2,4,3)])
+    # Genombruten fris och konsoler längs de båda skärmtaken.
+    for sign in (-1,1):
+        for z in (3.085,3.295):
+            rect(W,'Fris',ivory,sign*3.51,-13.346,z,3.625,.066,.048)
+        for j in range(11):
+            x=sign*(1.867+.327*j)
+            line('Frisstag',ivory,(x-.139,-13.345,3.292),(x,-13.345,3.088),.023,4)
+            line('Frisstag',ivory,(x,-13.345,3.088),(x+.139,-13.345,3.292),.023,4)
+        if not low:
+            for j in range(10):
+                x=sign*(2.02+.327*j)
+                line('Takprofil',ivory,(x,-13.372,3.451),(x,-11.522,3.451),.027,5)
     # The cast-iron canopy faces the lawn, not the shrubbery behind the hall.
     for s in [-1]:
         for x in [-5,-2,2,5]:

@@ -1,4 +1,4 @@
-# Så testade jag 0.4.0
+# Så testade jag modellerna
 
 Jag kunde öppna alla 100 GLB-filer i Blender. På några modeller finns det fortfarande risk för [flimmer underifrån](#flimmer).
 
@@ -7,12 +7,12 @@ Jag kunde öppna alla 100 GLB-filer i Blender. På några modeller finns det for
 | Blender 4.5.3 | 50 modeller med katalog, miniatyr, UV och två inpackade materialkartor |
 | Återimport i Blender | 100 av 100 filer, en mesh och en materialplats per fil |
 | glTF Validator 2.0.0-dev.3.10 | 100 filer, 0 fel och 0 varningar |
-| Trianglar totalt | 1 342 380 i LOD 0 och 623 623 i LOD 1 |
+| Trianglar totalt | 1 359 884 i LOD 0 och 622 995 i LOD 1 |
 | Text | 202 placeringar per nivå. Inget skymde texten i stickproven. Minsta beräknade färgkontrast var 4,63 till 1. Ljus, avstånd och vinkel påverkar läsbarheten. |
 
 Blender varnade för att båda bilderna får den första bildnodens inställningar. Båda använder redan linjär filtrering och upprepning.
 
-I Chrome jämförde jag de 100 inbyggda filerna med originalen. Alla kontrollsummor (SHA-256) stämde. Jag testade sökning, detaljnivåer, nedladdning, triangelnät och bakgrundsbyte. Visaren gjorde inga nätverksanrop.
+När jag byggde om katalogen jämförde jag de 100 inbäddade GLB-filerna med originalen. Alla stämde byte för byte.
 
 ## Flimmer
 
@@ -23,10 +23,10 @@ Jag ritade varje vy två gånger med samma ortografiska kamera (640 × 640 pixla
 | Vyer för alla 100 filer | Alla utslag | Utanför gemensamma kanter |
 |---|---:|---:|
 | Rakt underifrån | 2 | 2 |
-| Alla fem undre vyerna | 2 295 | 96 |
-| Alla tolv vyerna | 11 261 | 380 |
+| Alla fem undre vyerna | 2 319 | 94 |
+| Alla tolv vyerna | 11 709 | 379 |
 
-I de fem vyerna underifrån låg 2 199 av 2 295 utslag på gemensamma kanter. I tabellen nedan kan du se hur de övriga 96 fördelar sig mellan modellerna.
+I de fem vyerna underifrån låg 2 225 av 2 319 utslag på gemensamma kanter. I tabellen nedan kan du se hur de övriga 94 fördelar sig mellan modellerna.
 
 Skärningar, avrundning och ytor i samma plan kan ge utslag. En del syns knappt, andra kan flimra i din scen. Vissa tyg-, tak- och dekorpaneler är dubbelsidiga med flit.
 
@@ -39,12 +39,12 @@ I [mätfilen](djup-04.json) står i tur och ordning antalet utslag, täckta pixl
 |---|---:|---:|
 | M29 nr 834 · 3 Kålltorp | 4 | 0 |
 | Skansen Kronan | 14 | 1 |
-| Ostindiefararen Götheborg | 22 | 2 |
+| Ostindiefararen Götheborg | 11 | 0 |
 | Läppstiftet – Lilla Bommen 1 | 20 | 5 |
-| Feskekôrka | 7 | 0 |
+| Feskekôrka | 4 | 0 |
 | Ledbuss · 17 Östra Sjukhuset | 70 | 0 |
-| Landshövdingehus · Haga | 26 | 3 |
-| Palmhuset | 480 | 0 |
+| Landshövdingehus · Haga | 62 | 3 |
+| Palmhuset | 482 | 0 |
 | Eriksbergskranen | 2 | 1 |
 | M1 nr 15 · Lisebergslinjen | 6 | 2 |
 | Älvsborgsbron | 31 | 0 |

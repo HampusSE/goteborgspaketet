@@ -17,9 +17,9 @@ Sju spetsgavlar vetter mot kanalen. På gatusidan finns två mindre entréer.
 
 </details>
 
-**44,363 × 17,72 × 14,26 m** (X × Y × Z) · [Nio vinklar](../Paket/Vyer/feskekorka.png) · [I en scen](Scener.md#quay)
+**44,363 × 17,72 × 15,635 m** (X × Y × Z) · [Nio vinklar](../Paket/Vyer/feskekorka.png) · [I en scen](Scener.md#quay)
 
-[GLB för närbilder](../Paket/GLB/LOD0/feskekorka.glb) · LOD&nbsp;0 · 42 361 trianglar<br>
-[GLB för avstånd](../Paket/GLB/LOD1/feskekorka.glb) · LOD&nbsp;1 · 21 051 trianglar
+[GLB för närbilder](../Paket/GLB/LOD0/feskekorka.glb) · LOD&nbsp;0 · 43 937 trianglar<br>
+[GLB för avstånd](../Paket/GLB/LOD1/feskekorka.glb) · LOD&nbsp;1 · 18 563 trianglar
 
 [Göteborgspaketet](../README.md) · [Modellregister](Register.md) · [Licenser](../LICENSE.md)

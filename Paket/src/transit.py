@@ -442,6 +442,21 @@ def _gbg_traffic(kind, variant=None):
             rod('Dragstång',(s*H,0,.412),(s*(H+.396),0,.412),.079,dark)
             box('Koppel',(s*(H+.414),0,.412),(.104,.381,.228),metal,.024)
             box('Koppeltapp',(s*(H+.448),0,.412),(.037,.116,.134),gasket,.015)
+            if s==1:
+                # Gul skyddskåpa, ribbad frontplåt och krominfattade lyktor på vagn 834.
+                box('Koppelkåpa',(H+.374,0,.512),(.153,.409,.126),'#EFB33B',.025)
+                for z in (.319,.641,.679):
+                    fbox('Pressad list',s,0,z,1.949,.019,'#55A2C0',.024,.019)
+                for t in (-1,1):
+                    cyl('Kromring',(H+.077,t*.866,.722),.113,.016,steel,(0,pi/2,0),18)
+                    cyl('Lins',(H+.087,t*.866,.722),.087,.012,'#FFE5AE',(0,pi/2,0),18)
+                    if not low:
+                        for k in (-1,0,1):
+                            fbox('Linsribba',1,t*.866+.039*k,.722,.006,.132,white,.006,.096)
+                        for y in (.481,.764):
+                            fbox('Gummiskydd',1,t*y,.518,.153,.149,gasket,.064,.074,.015)
+                        rod('Torkarfäste',(nose(2.553)+.055,t*.347,2.553),(nose(2.44)+.055,t*.338,2.44),.023,steel)
+                        fbox('Solskydd',1,t*.537,2.447,.747,.036,'#5D7379',.013,.044)
         else:
             fbox('Nedre sarg',s,0,.372,2.03,.115,blue,.124,.045,.045)
             if s==1: fbox('Frontpanel',s,0,.668,2.182,.581,blue,.096,.022,.042)
